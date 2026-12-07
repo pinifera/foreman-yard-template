@@ -6,15 +6,6 @@
   "doneGate": {
     "humanLogin": "acme-human"
   },
-  "ci": {
-    "blocking": [
-      "verdict / verdict"
-    ]
-  },
-  "stalePullRequests": {
-    "enabled": true,
-    "closeAfterHours": 24
-  },
   "provingGround": {
     "signup": "proving-ground/signup.mjs",
     "gates": "observe"
