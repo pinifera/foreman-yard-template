@@ -1,0 +1,2 @@
+# The build writes the snapshot of this tree beside it; it is derived, never a source file.
+mirror/generated/

@@ -1,0 +1,43 @@
+# The item form: what is true now and one test name admit an item; owns is optional.
+
+name: Item
+description: A failing test, a user-visible defect, or a missing capability
+title: ""
+labels: ["priority:P2"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is true now
+      description: The present behaviour, concretely.
+    validations:
+      required: true
+
+  - type: input
+    id: closing
+    attributes:
+      label: Closing condition
+      description: The name of one test that passes when this is done.
+      placeholder: TestTheRequestIsAnswered
+    validations:
+      required: true
+
+  - type: textarea
+    id: owns
+    attributes:
+      label: owns
+      description: The paths this item will touch, one per line. Optional — leave it out when the paths are not known yet.
+      placeholder: |
+        internal/feature/
+        internal/feature/handler.go
+    validations:
+      required: false
+
+  - type: input
+    id: blocked
+    attributes:
+      label: blocked-by
+      description: Issue references, if any. Leave empty otherwise.
+      placeholder: "#12"
+    validations:
+      required: false
